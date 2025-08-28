@@ -1,0 +1,30 @@
+//John Rosario Castro 
+import java.util.Scanner;
+public class Main{
+	public static void main(String[] args) {
+		Scanner scnr = new Scanner(System.in);
+		int randNum = (int)(Math.random()*10)+1;
+		System.out.println(randNum);
+		int tries = 5;
+		
+		while (tries > 0) {
+		    System.out.println("Guess a number: ");
+		    int Guess = scnr.nextInt();
+		    
+		    if (Guess == randNum) {
+		    System.out.println("Congratulations! You've guessed the correct number.");
+		    break;} else if (Guess < randNum) {
+		    System.out.println("Too Low, try again.");
+		    } else if (Guess > randNum) {
+		    System.out.println("Too high, try again.");}
+		   
+		   tries--;
+		   if (tries > 0) {
+		       System.out.printf("AMOUNT OF TRIES: %d\n", tries);}
+		   
+		   if (tries == 0) {
+		       System.out.printf("Out of tries!, the number was %d", randNum);} 		
+		    
+		}
+	}
+}
